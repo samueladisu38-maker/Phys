@@ -1,0 +1,9 @@
+{
+  "12": [
+    { "q": "The unit of Magnetic Flux is:", "a": "Weber", "opt": ["Tesla", "Weber", "Henry", "Farad"] }
+  ],
+  "11": [
+    { "q": "Projectile motion is motion in:", "a": "Two dimensions", "opt": ["One dimension", "Two dimensions", "Three dimensions", "Circular"] }
+  ],
+  "10": [], "9": []
+}
